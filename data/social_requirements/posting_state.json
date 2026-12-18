@@ -3825,6 +3825,11 @@
       "idea_id": "62bce031-3e85-42c5-9aff-16777f4890cb",
       "cluster_id": "demand_002",
       "posted_at": "2026-12-17T18:22:20.331440+00:00"
+    },
+    "3ea49dd3a465318c1778c09e61f09ea435342212f722ba7840e1648e387fc804": {
+      "idea_id": "d3c240ff-125e-4037-8f05-b1cbcab0b876",
+      "cluster_id": "demand_002",
+      "posted_at": "2026-12-18T18:04:02.435819+00:00"
     }
   },
   "runs": [
@@ -5417,6 +5422,12 @@
       "posted_at": "2026-12-17T18:22:20.331471+00:00",
       "results_count": 2,
       "posted_count": 2
+    },
+    {
+      "run_dir": "data/social_requirements/20261218_180356_utc",
+      "posted_at": "2026-12-18T18:04:02.435860+00:00",
+      "results_count": 2,
+      "posted_count": 1
     }
   ]
 }
