@@ -3855,6 +3855,21 @@
       "idea_id": "cac320cb-60ac-422d-b0ce-af400dc7c100",
       "cluster_id": "demand_002",
       "posted_at": "2026-12-23T19:33:33.118691+00:00"
+    },
+    "c7b43266a1c7fcb53c4e194adb3656854e3d11d31edb40abd5716dafa8f3ed6d": {
+      "idea_id": "a11016c5-ea23-44a7-823d-9259a90d5a88",
+      "cluster_id": "demand_001",
+      "posted_at": "2026-12-24T19:29:33.582716+00:00"
+    },
+    "5d2adc259109aab0b215e2e42f49068084fef233c6a413d536b745ed8683b10c": {
+      "idea_id": "19361da7-9621-4553-a0e5-784c9f1ea31e",
+      "cluster_id": "demand_002",
+      "posted_at": "2026-12-24T19:29:37.425230+00:00"
+    },
+    "ed944c4466762ebee6009a6928f1786eb0c1418d7be75ebbf46f7353036c9854": {
+      "idea_id": "7fdbd134-a78c-4cc3-9f96-8fbaad926eff",
+      "cluster_id": "demand_003",
+      "posted_at": "2026-12-24T19:29:38.559002+00:00"
     }
   },
   "runs": [
@@ -5483,6 +5498,12 @@
       "posted_at": "2026-12-23T19:33:33.118721+00:00",
       "results_count": 2,
       "posted_count": 2
+    },
+    {
+      "run_dir": "data/social_requirements/20261224_192927_utc",
+      "posted_at": "2026-12-24T19:29:38.559028+00:00",
+      "results_count": 3,
+      "posted_count": 3
     }
   ]
 }
